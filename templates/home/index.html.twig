@@ -1,0 +1,14 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Accueil - Secret Message{% endblock %}
+
+{% block body %}
+    <div class="message-container">
+        <div class="message-card">
+            <div class="message-icon">🔒</div>
+            <h2 class="message-title">Message Secret</h2>
+            <p class="message-content">{{ message }}</p>
+        </div>
+    </div>
+{% endblock %}
+
